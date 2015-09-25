@@ -6,4 +6,4 @@ O Código com todos os componentes do padrão template PLUGIN, estão disponivei
 
 Para visualizar um exemplo de aplicação do template PLUGIN, clique no link abaixo:
 
-[https://github.com/pluginplanejamento/plugin/blob/master/web/login.xhtml](Exemplo de Aplicação)
+[Exemplo de Aplicação](https://github.com/pluginplanejamento/plugin/blob/master/web/login.xhtml)
