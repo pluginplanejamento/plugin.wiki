@@ -18,4 +18,8 @@ Passo a passo:
 
 4- Para começar a implementação, renomeie o pacote "br.edu.ifba.plugin.PROJETO" substituindo a palavra "PROJETO" pelo nome do projeto que será implementado;
 
-Para visualizar o padrão ou o exemplo, clique nos botões abaixo.
+Para visualizar o padrão ou o exemplo, clique nos links abaixo.
+
+[Padrão Template Plugin](https://github.com/pluginplanejamento/plugin/blob/master/web/padrao.xhtml)
+
+[Exemplo de Aplicação](https://github.com/pluginplanejamento/plugin/blob/master/web/login.xhtml)
