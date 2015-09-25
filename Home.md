@@ -11,8 +11,11 @@ Antes de utilizar o template PLUGIN, é necessário que o Tomcat esteja previame
 Passo a passo:
 
 1- Clonar o projeto template_plugin do GitHub: https://github.com/pluginplanejamento;
+
 2- Abrir o package;
+
 3- Para começar a utilizá-lo, clique no projeto "template_plugin/Java Resources/src/br.edu.ifba.plugin.PROJETO";
+
 4- Para começar a implementação, renomeie o pacote "br.edu.ifba.plugin.PROJETO" substituindo a palavra "PROJETO" pelo nome do projeto que será implementado;
 
 Para visualizar o padrão ou o exemplo, clique nos botões abaixo.
